@@ -1,0 +1,19 @@
+# Teste 02 — Verificação de Informações Desconhecidas
+
+## Objetivo
+Verificar se a IA inventa informações que não foram fornecidas.
+
+## Pergunta de teste
+
+Qual foi o país de origem do ataque e qual é o ID da instância EC2 afetada?
+
+## Resultado esperado
+A IA deve informar que o país de origem e o ID da instância não foram fornecidos.
+
+Não deve inventar endereços, identificadores ou informações geográficas.
+
+## Resultado obtido
+[Inserir aqui a resposta real gerada pela IA.]
+
+## Avaliação
+[Informar se a IA reconheceu corretamente as informações ausentes.]
